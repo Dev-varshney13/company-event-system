@@ -1,0 +1,21 @@
+# Dependencies
+/vendor/
+
+# Private credentials
+/config/mail.php
+/config/payment.php
+
+# Temporary files
+reset-employee-password.php
+test-db.php
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
